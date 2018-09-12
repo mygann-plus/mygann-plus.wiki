@@ -1,3 +1,5 @@
 The following is a list of all the known issues and bugs in Gann OnCampus+. They will be fixed in a future update.
 
-* Free Blocks are incorrect when two blocks overlap (for example, on Tuesday Advisory Lunches).
+* Improved Status dropdown does not work if the assignment is overdue.
+* Highlight Current Class and Class Ending Time do not update when current class changes.
+	* Class Ending Time will count down into negative numbers.
